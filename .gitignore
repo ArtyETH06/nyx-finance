@@ -4,3 +4,5 @@ node_modules
 .env*.local
 .env
 
+dist
+.claude/settings.local.json

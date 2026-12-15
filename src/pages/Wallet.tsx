@@ -34,7 +34,7 @@ function resolveRpcUrl(): string {
   if (configured && configured.trim() && !configured.toLowerCase().includes('quicknode')) {
     return configured.trim()
   }
-  return 'https://monad-testnet.g.alchemy.com/v2/lj2xftxNKQ7eSHtLRji-o'
+  throw new Error('VITE_MONAD_RPC_URL is not set')
 }
 
 type EthereumProvider = {
